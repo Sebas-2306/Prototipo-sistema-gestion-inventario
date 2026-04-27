@@ -1,0 +1,205 @@
+/* Reset básico */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo minimalista */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #000000,
+        #1a3199
+    );
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+
+.container {
+    background-color: #FFFFFF;
+
+    padding: 35px;
+
+    width: 380px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+/* Efecto suave */
+
+.container:hover {
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Títulos */
+
+h2 {
+    text-align: center;
+
+    color: #2563EB;
+
+    margin-bottom: 20px;
+
+    font-weight: 600;
+}
+
+/* Etiquetas */
+
+label {
+    font-size: 14px;
+
+    color: #475569;
+
+    margin-top: 10px;
+
+    display: block;
+}
+
+/* Campos de entrada */
+
+input {
+    width: 100%;
+
+    padding: 11px;
+
+    margin-top: 5px;
+    margin-bottom: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid #CBD5E1;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+/* Efecto al seleccionar */
+
+input:focus {
+    border-color: #2563EB;
+
+    outline: none;
+
+    box-shadow:
+        0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Botones */
+
+button {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #2563EB;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    margin-top: 10px;
+}
+
+/* Hover botón */
+
+button:hover {
+    background-color: #1D4ED8;
+}
+
+/* Botón cancelar */
+
+.cancelar {
+    background-color: #94A3B8;
+}
+
+.cancelar:hover {
+    background-color: #64748B;
+}
+
+/* Mensajes de error */
+
+.error {
+    color: #DC2626;
+
+    background-color: #FEE2E2;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    text-align: center;
+
+    margin-bottom: 15px;
+
+    font-weight: 500;
+}
+
+/* Mensajes correctos */
+
+.success {
+    color: #065F46;
+
+    background-color: #D1FAE5;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+/* Diseño responsivo para celulares */
+
+@media (max-width: 480px) {
+
+.container {
+    width: 90%;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+button {
+    padding: 14px;
+    font-size: 16px;
+}
+
+input {
+    padding: 12px;
+    font-size: 16px;
+}
+
+table {
+    font-size: 12px;
+}
+
+}
